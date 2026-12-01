@@ -60,7 +60,7 @@ main::after{
     bottom: 0;
     height: 100px;
     width:100% ;
-    background: linear-gradient(to top #b3bdbb,transparent )
+    background: linear-gradient(to top #eff3f2,transparent )
 }
 .main img{
 position: absolute;
@@ -83,7 +83,7 @@ object-fit:cover ;
   width: 100%;
   max-width: 1150px;
   margin: 30px auto;
-  background: #101311;
+  background: #131714;
   color: #ece1e9;
   padding: 30px;
   border-radius: 15px;
@@ -181,7 +181,7 @@ object-fit:cover ;
     line-height: 1.6;
 }
 .profile-card {
-    background: rgba(255, 255, 255, 0.05);
+    background: rgba(219, 210, 210, 0.05);
     border: 1px solid rgba(255, 255, 255, 0.15);
     border-radius: 16px;
     padding: 30px;
@@ -189,7 +189,7 @@ object-fit:cover ;
     margin: 40px auto;
     text-align: center;
     backdrop-filter: blur(10px);
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 8px 32px rgba(2, 2, 2, 0.3);
 }
 
 .profile-info h2 {
@@ -581,4 +581,4 @@ img, video {
 
 @media (max-width: 768px) {
   h1 { font-size: 22px; }
-}
+}  
