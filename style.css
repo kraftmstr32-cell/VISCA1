@@ -42,8 +42,8 @@ header ul li a{
     border-radius: 20px;
 }
 header ul li a:hover, .active{
-background:#150612;
-color: rgb(140, 63, 147);
+background:#3a2837;
+color: rgb(246, 235, 247);
 }
 .main{
 position: relative;
@@ -117,8 +117,8 @@ object-fit:cover ;
 
 .content .btn {
     text-decoration: none;
-    background: #290942;
-    color: #e8e2e7;
+    background: #78568e;
+    color: #f4eff4;
     padding: 10px 30px;
     border-radius: 20px;
     font-weight: bold;
@@ -127,7 +127,7 @@ object-fit:cover ;
 }
 
 .content .btn:hover {
-    background: #57486e;
+    background: #4f2193;
     color: #fff;
 }
 .details-section {
