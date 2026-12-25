@@ -6,6 +6,7 @@
     <link rel="stylesheet" href="style.css"
     <title> Welcome to my first website!</title>
 </head>
+
 <body>
     <header>
         <h2><a href="#" class="logo">VISCA</a></h2>
@@ -113,6 +114,42 @@
     <a href="pdfs/taregh3.pdf" target="_blank" class="btn-view">عرض الملف</a>
     <a href="pdfs /taregh3.pdf" download class="btn-download">تحميل PDF</a>
   </div>
+<section class="comment-box">
+  <h2>ابعتلي تعليق 📩</h2>
+  <input id="name" placeholder="👤 اسمك">
+  <textarea id="comment" placeholder="💬 اكتب تعليقك هنا..."></textarea>
+  <button onclick="sendMessage()">إرسال 🚀</button>
+  <p id="done"></p>
+</section>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script>
+const firebaseConfig = {
+  apiKey: "AIzaSyDAr_GYD0P__h-Q_XEnLe0i9Db9JeYo_kA",
+  authDomain: "visca1w-a8f58.firebaseapp.com",
+  projectId: "visca1w-a8f58",
+  storageBucket: "visca1w-a8f58.firebasestorage.app",
+  messagingSenderId: "76841379337",
+  appId: "1:76841379337:web:9e25809c7e495a4637fad8"
+};
+
+firebase.initializeApp(firebaseConfig);
+const db = firebase.firestore();
+
+async function sendMessage() {
+  let name = document.getElementById("name").value.trim();
+  let text = document.getElementById("comment").value.trim();
+  if (!name || !text) return alert("اكتب اسمك والتعليق الأول");
+
+  await db.collection("messages").add({
+    name, text,
+    time: firebase.firestore.FieldValue.serverTimestamp()
+  });
+
+  document.getElementById("comment").value = "";
+  document.getElementById("done").innerText = "تم إرسال تعليقك ✅";
+}
+</script>
   <footer>
     <h3>VISCA</h3>
     <p>Thanks for visiting! Follow me on:</p>
@@ -129,5 +166,6 @@
 <p>If you need help or want an edit, send me a message.</p>
     <p class="copy">© 2026 VISCA - All Rights Reserved For Abdo </p>
 </footer>
+
 </body>
 </html> 

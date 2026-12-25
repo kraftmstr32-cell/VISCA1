@@ -760,3 +760,66 @@ footer p{
 .small-box, .medium-box, .large-box {
   margin: 0 auto 30px;
 }
+.comment-box {
+  max-width: 550px;
+  margin: 40px auto;
+  padding: 25px;
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 20px;
+  text-align: right;
+  font-family: 'Cairo', sans-serif;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+.comment-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.comment-box input,
+.comment-box textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  margin: 8px 0;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.9);
+  font-size: 16px;
+  font-family: inherit;
+  outline: none;
+  transition: 0.3s;
+}
+.comment-box textarea {
+  height: 120px;
+  resize: none;
+}
+.comment-box input:focus,
+.comment-box textarea:focus {
+  border-color: #FFD700;
+  transform: scale(1.02);
+}
+.comment-box button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 12px;
+  background: #2db189;
+  color: #222;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: inherit;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.comment-box button:hover {
+  background: #71662a;
+  transform: translateY(-2px);
+}
+.comment-box button:active {
+  transform: scale(0.98);
+}
+#done {
+  text-align: center;
+  font-weight: bold;
+}

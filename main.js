@@ -26,3 +26,12 @@ if(scrollY >= 120){
 } else {
     document.querySelector('.main').style.background = 'linear-gradient(#200016, #10001f)';
 }
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /messages/{id} {
+      allow create: if true;
+      allow read, update, delete: if false;
+    }
+  }
+}
