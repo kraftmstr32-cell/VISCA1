@@ -823,3 +823,26 @@ footer p{
   text-align: center;
   font-weight: bold;
 }
+/* وقف النزول الزيادة تحت الفوتر */
+html, body {
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow-x: hidden !important;
+}
+footer {
+  margin-bottom: 0 !important;
+  padding-bottom: 20px !important;
+}
+section {
+  min-height: auto !important;
+}
+.main {
+  position: relative !important;
+  overflow: hidden !important;
+  height: 100vh !important;
+}
+.main img {
+  position: absolute !important;
+}

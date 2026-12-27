@@ -26,7 +26,3 @@ if(scrollY >= 120){
 } else {
     document.querySelector('.main').style.background = 'linear-gradient(#200016, #10001f)';
 }
-// عدّاد الزيارات
-firebase.firestore().collection("stats").doc("visits").set({
-  count: firebase.firestore.FieldValue.increment(1)
-}, { merge: true });

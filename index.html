@@ -115,7 +115,7 @@
     <a href="pdfs /taregh3.pdf" download class="btn-download">تحميل PDF</a>
   </div>
 <section class="comment-box">
-  <h2>ابعتلي تعليق  + االتعليق بيوصلي فقط  📩</h2>
+  <h2>ابعتلي تعليق 📩</h2>
 
   <input id="name" placeholder="👤 اسمك">
   <textarea id="comment" placeholder="💬 اكتب تعليقك هنا..."></textarea>
@@ -134,9 +134,12 @@ const firebaseConfig = {
   appId: "1:76841379337:web:9e25809c7e495a4637fad8"
 };
 
+
 firebase.initializeApp(firebaseConfig);
 const db = firebase.firestore();
-
+db.collection("stats").doc("visits").set({
+  count: firebase.firestore.FieldValue.increment(1)
+}, { merge: true });
 async function sendMessage() {
   let name = document.getElementById("name").value.trim();
   let text = document.getElementById("comment").value.trim();
