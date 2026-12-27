@@ -26,12 +26,7 @@ if(scrollY >= 120){
 } else {
     document.querySelector('.main').style.background = 'linear-gradient(#200016, #10001f)';
 }
-rules_version = '2';
-service cloud.firestore {
-  match /databases/{database}/documents {
-    match /messages/{id} {
-      allow create: if true;
-      allow read, update, delete: if false;
-    }
-  }
-}
+// عدّاد الزيارات
+firebase.firestore().collection("stats").doc("visits").set({
+  count: firebase.firestore.FieldValue.increment(1)
+}, { merge: true });
